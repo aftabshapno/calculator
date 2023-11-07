@@ -1,0 +1,49 @@
+@options
+@packages
+-encoding
+'UTF-8'
+-protected
+-source
+'11'
+-sourcepath
+'/Users/sazmina/eclipse-workspace/calculator/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2023. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'/Users/sazmina/eclipse-workspace/calculator/target/site/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'CS2800-Coursework-1 0.0.1-SNAPSHOT API'
+-linkoffline
+'https://docs.oracle.com/en/java/javase/11/docs/api' '/Users/sazmina/eclipse-workspace/calculator/target/javadoc-bundle-options'
+-use
+-version
+-windowtitle
+'CS2800-Coursework-1 0.0.1-SNAPSHOT API'
+calculator
+/Users/sazmina/eclipse-workspace/calculator/src/main/java/.DS_Store = 1697321069699
+/Users/sazmina/eclipse-workspace/calculator/src/main/java = 1697321069698
+/Users/sazmina/eclipse-workspace/calculator/target/site/apidocs/tag-search-index.js = 1697321608358
+/Users/sazmina/eclipse-workspace/calculator/target/site/apidocs/overview-tree.html = 1697321608343
+/Users/sazmina/eclipse-workspace/calculator/target/site/apidocs/module-search-index.js = 1697321608357
+/Users/sazmina/eclipse-workspace/calculator/target/site/apidocs/index.html = 1697321608381
+/Users/sazmina/eclipse-workspace/calculator/target/site/apidocs/package-search-index.js = 1697321608357
+/Users/sazmina/eclipse-workspace/calculator/target/site/apidocs/jquery-ui.overrides.css = 1697321608420
+/Users/sazmina/eclipse-workspace/calculator/target/site/apidocs/serialized-form.html = 1697321608319
+/Users/sazmina/eclipse-workspace/calculator/target/site/apidocs/index-all.html = 1697321608376
+/Users/sazmina/eclipse-workspace/calculator/target/site/apidocs/allpackages-index.html = 1697321608356
+/Users/sazmina/eclipse-workspace/calculator/target/site/apidocs/member-search-index.js = 1697321608358
+/Users/sazmina/eclipse-workspace/calculator/target/site/apidocs/copy.svg = 1697321608405
+/Users/sazmina/eclipse-workspace/calculator/target/site/apidocs/script.js = 1697321608402
+/Users/sazmina/eclipse-workspace/calculator/target/site/apidocs/stylesheet.css = 1697321608397
+/Users/sazmina/eclipse-workspace/calculator/target/site/apidocs/search-page.js = 1697321608411
+/Users/sazmina/eclipse-workspace/calculator/target/site/apidocs/help-doc.html = 1697321608394
+/Users/sazmina/eclipse-workspace/calculator/target/site/apidocs/element-list = 1697321608300
+/Users/sazmina/eclipse-workspace/calculator/target/site/apidocs/search.html = 1697321608379
+/Users/sazmina/eclipse-workspace/calculator/target/site/apidocs/allclasses-index.html = 1697321608355
+/Users/sazmina/eclipse-workspace/calculator/target/site/apidocs/type-search-index.js = 1697321608358
+/Users/sazmina/eclipse-workspace/calculator/target/site/apidocs/search.js = 1697321608408
