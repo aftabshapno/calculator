@@ -1,7 +1,7 @@
 package calculator;
 
 /**
- * Exception used to handle invalid input of data types.
+ * Customised exception used to handle invalid input of data types.
  *
  * @author Aftab Shapno.
  * 
