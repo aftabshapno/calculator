@@ -15,7 +15,7 @@ public class BadTypeException extends Exception {
    */
   public BadTypeException(String errorMessage) {
     super(errorMessage);
-    System.out.println("Bad data type detected.");
+    System.out.println("Bad data type detected."); // Error message shown to indicate bad type error
   }
 
 }
