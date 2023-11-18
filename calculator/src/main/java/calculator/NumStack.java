@@ -24,7 +24,7 @@ public class NumStack {
    * Pop method to remove value from the top of stack.
    *
    * @return float value at top of stack
-   * @throws BadTypeException when data of incorrect type is used
+   * @throws BadTypeException when incorrect data type is used
    */
   public float pop() throws EmptyStack, BadTypeException {
     return numStack.pop().getValue();
@@ -36,11 +36,11 @@ public class NumStack {
    * @return true if the stack is empty
    */
   public boolean isEmpty() {
-    return numStack.size() == 0; // check if stack size is 0, i.e. empty
+    return numStack.size() == 0; // check if stack size is 0 (i.e. empty)
   }
 
   /**
-   * Access the Stack class directly.
+   * Directly access the Stack class.
    *
    * @return numStack pointer to the current stack
    */
