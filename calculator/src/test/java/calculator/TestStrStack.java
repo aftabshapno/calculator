@@ -56,7 +56,7 @@ public class TestStrStack {
   }
   
   /**
-   * Test 4 - push a value to the stack, then pop it off to see if they are the same
+   * Test 4 - push a value to the stack, then pop it off to see if they are the same.
    */
   @Test
   public void testPushPop() throws EmptyStackException, BadTypeException, EmptyStack {
