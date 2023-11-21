@@ -2,7 +2,7 @@ package calculator;
 
 /**
  * RevPolishCalc Class for evaluating string expressions.
- * 
+ *
  * @author Aftab Shapno.
  * 
  */
@@ -11,7 +11,7 @@ public final class RevPolishCalc {
   /**
    * Process reverse polish expression.
    * Return result.
-   * 
+   *
    * @param what - string expression to be evaluated
    * @return result - evaluated expression
    * @throws InvalidExpression - when a invalid expression is entered
