@@ -1,5 +1,12 @@
 package calculator;
 
-public class CalcType {
+/**
+ * Representation of calculator types.
+ * 
+ * @author Aftab Shapno
+ *
+ */
 
+public enum CalcType {
+  INFIX, REVERSEPOLISH;
 }
