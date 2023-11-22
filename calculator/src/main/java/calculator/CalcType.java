@@ -2,7 +2,7 @@ package calculator;
 
 /**
  * Representation of calculator types.
- * 
+ *
  * @author Aftab Shapno
  *
  */

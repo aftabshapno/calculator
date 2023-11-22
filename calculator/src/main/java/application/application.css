@@ -1,0 +1,27 @@
+.label {
+	-fx-font-weight: bold;
+}
+
+.radio-button {
+	-fx-font-weight: bold;
+	-fx-background-color: #F2F2F2;
+}
+
+.button {
+	-fx-font-weight: bold;
+}
+
+#result {
+	-fx-background-color: #EBE1F2;
+}
+
+#error {
+	-fx-font-weight: bold;
+	-fx-text-fill: red;
+}
+
+#mode {
+	-fx-text-fill: black;
+	-fx-background-color: #F2F2F2;
+
+}
