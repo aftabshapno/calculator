@@ -9,7 +9,7 @@
 <?import javafx.scene.layout.Pane?>
 <?import javafx.scene.text.Font?>
 
-<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="233.0" prefWidth="419.0" style="-fx-background-color: #dfceed;" stylesheets="@application.css" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.GuiView">
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="233.0" prefWidth="419.0" style="-fx-background-color: #d9efff;" stylesheets="@application.css" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.GuiView">
    <children>
       <Button fx:id="calcButton" layoutX="313.0" layoutY="153.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="95.0" stylesheets="@application.css" text="Calculate" />
       <Label layoutX="11.0" layoutY="73.0" prefHeight="20.0" prefWidth="77.0" text="Expression:">
@@ -22,7 +22,7 @@
             <Font size="14.0" />
          </font>
       </Label>
-      <Label id="result" fx:id="resultLabel" layoutX="94.0" layoutY="99.0" prefHeight="25.0" prefWidth="314.0" style="-fx-background-color: #ebe1f2;" stylesheets="@application.css">
+      <Label id="result" fx:id="resultLabel" layoutX="94.0" layoutY="99.0" prefHeight="25.0" prefWidth="314.0" style="-fx-background-color: #ebf6ff;" stylesheets="@application.css">
          <font>
             <Font size="14.0" />
          </font>
@@ -46,6 +46,6 @@
          </children>
       </HBox>
       <Label id="error" fx:id="errorLabel" layoutX="94.0" layoutY="130.0" prefHeight="17.0" prefWidth="237.0" text="" />
-      <Label id="mode" fx:id="modeLabel" layoutX="23.0" layoutY="161.0" style="-fx-background-color: #dfceed;" text="Reverse Polish " />
+      <Label id="mode" fx:id="modeLabel" layoutX="23.0" layoutY="161.0" style="-fx-background-color: #d9efff;" text="Reverse Polish " />
    </children>
 </Pane>
