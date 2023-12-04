@@ -54,7 +54,7 @@ public class ModelViewControllerDriver extends Application {
    */
   public void start(Stage primaryStage) {
     try {
-      Scene scene = new Scene(root, 419, 233);
+      Scene scene = new Scene(root, 419, 320);
       scene.getStylesheets().add(getClass().getResource("application.css").toExternalForm());
       primaryStage.setTitle("CS2800 CW2 calculator");
       primaryStage.setScene(scene);
