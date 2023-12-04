@@ -14,7 +14,7 @@
       <Button fx:id="calcButton" layoutX="313.0" layoutY="153.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="95.0"  style="-fx-font-family: 'Baskerville'; -fx-font-style: italic;" stylesheets="@application.css" text="Calculate" />
       <Label layoutX="11.0" layoutY="73.0" prefHeight="20.0" prefWidth="77.0" text="Expression:" style="-fx-font-family: 'Baskerville'; -fx-font-style: italic;">
          <font>
-            <Font size="14.0" />
+            <Font family="baskerville" size="14.0" />
          </font>
       </Label>
       <Label layoutX="38.0" layoutY="102.0" prefHeight="20.0" prefWidth="50.0" text="Result:"  style="-fx-font-family: 'Baskerville'; -fx-font-style: italic;">
